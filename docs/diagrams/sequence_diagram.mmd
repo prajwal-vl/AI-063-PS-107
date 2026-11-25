@@ -1,0 +1,20 @@
+sequenceDiagram
+    actor Operator
+    participant Main
+    participant Parser
+    participant Validator
+    participant Service
+    participant Repository
+    participant Report
+
+    Operator->>Main: Submit command or monthly workflow
+    Main->>Parser: Parse command and load input
+    Parser-->>Main: Parsed data
+    Main->>Validator: Validate input and business rules
+    Validator-->>Main: Validation result
+    Main->>Service: Execute business operation
+    Service->>Repository: Read or persist domain data
+    Repository-->>Service: Domain data
+    Service-->>Main: Operation result
+    Main->>Report: Generate requested output
+    Report-->>Operator: Report

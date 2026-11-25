@@ -1,0 +1,1 @@
+"""Ledger report generation."""

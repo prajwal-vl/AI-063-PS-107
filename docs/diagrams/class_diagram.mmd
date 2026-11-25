@@ -1,0 +1,23 @@
+classDiagram
+    Property o-- Room
+    Room o-- Bed
+    Resident --> Occupancy
+    Occupancy --> Bed
+    Resident --> MealSubscription
+    Resident --> Bill
+    Bill --> Ledger
+    Bill --> Payment
+    Resident --> Absence
+    Resident --> WaitlistEntry
+
+    class Property
+    class Room
+    class Bed
+    class Resident
+    class Occupancy
+    class MealSubscription
+    class Bill
+    class Ledger
+    class Payment
+    class Absence
+    class WaitlistEntry
