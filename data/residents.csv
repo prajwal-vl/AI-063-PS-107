@@ -1,0 +1,5 @@
+
+resident_id,resident_name,property_id,room_id,bed_id,room_type,ac_type,joining_date,leaving_date
+R001,Aarav,P001,101,B101,DOUBLE,AC,2026-01-01,
+R002,Diya,P001,101,B102,DOUBLE,AC,2026-01-01,
+R003,Rohan,P001,102,B103,SINGLE,NON_AC,2026-01-15,

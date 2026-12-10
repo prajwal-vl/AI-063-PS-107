@@ -1,0 +1,5 @@
+
+event_id,resident_id,event_type,start_date,end_date,meal_plan,amount,description
+E001,R001,MEAL_SUBSCRIPTION,2026-01-01,2026-01-31,STANDARD,0,Monthly meal subscription
+E002,R002,MEAL_SUBSCRIPTION,2026-01-01,2026-01-31,PREMIUM,0,Monthly meal subscription
+E003,R003,MEAL_SUBSCRIPTION,2026-01-15,2026-01-31,STANDARD,0,Partial month meal subscription

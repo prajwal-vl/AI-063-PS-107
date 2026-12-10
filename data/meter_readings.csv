@@ -1,0 +1,4 @@
+
+reading_id,property_id,room_id,reading_date,previous_reading,current_reading,rate_per_unit
+M001,P001,101,2026-01-31,1000,1150,8.00
+M002,P001,102,2026-01-31,500,620,8.00
